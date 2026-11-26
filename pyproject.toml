@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benchit"
+version = "1.0.0"
+description = "Run a command N times and report timing statistics (min, max, mean, median, stdev, p90, p95, p99)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+benchit = "benchit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["benchit*"]
